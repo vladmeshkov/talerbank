@@ -1,0 +1,10 @@
+node_modules/
+backups/
+coverage/
+db/schema.sql
+client/img/
+client/fonts/
+assets/
+package-lock.json
+# разметка страниц: пробелы между строчными элементами значимы, файлы оформляются вручную
+client/js/**/*.html
