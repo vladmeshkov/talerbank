@@ -37,11 +37,13 @@ Node.js 22, Express 5, MySQL 8.4, JavaScript без фреймворков, Vite
 
 Нужны Node.js 22+ и MySQL 8. Создайте базы `talerbank` и `talerbank_test` и пользователя с доступом к ним.
 
+```
 npm install
 npm run setup        # создаёт .env со случайными ключами
 npm run db:migrate
 npm run db:seed      # демо-пользователи
 npm start            # http://localhost:3000
+```
 
 Строку подключения к базе укажите в `.env` (`DATABASE_URL`). Тесты: `npm test`.
 
